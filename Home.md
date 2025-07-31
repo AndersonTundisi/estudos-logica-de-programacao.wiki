@@ -25,7 +25,7 @@ Esta wiki apresenta detalhes sobre a lógica abordada nos exemplos e explica a e
 
 | Linguagem     | Ícone | Caminho                                     |
 |---------------|:-----:|---------------------------------------------|
-| Python        | 🐍    | [`PYTHON'](PYTHON) |
+| Python        | 🐍    | [PYTHON](PYTHON) |
 | Java          | ☕    | [`java/logica.java`](./java/logica.java) |
 | C             | 🔣    | [`c/logica.c`](./c/logica.c) |
 | C++           | 🧩    | [`cpp/logica.cpp`](./cpp/logica.cpp) |
