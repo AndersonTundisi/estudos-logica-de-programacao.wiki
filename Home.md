@@ -26,15 +26,15 @@ Esta wiki apresenta detalhes sobre a lógica abordada nos exemplos e explica a e
 | Linguagem     | Ícone | Caminho                                     |
 |---------------|:-----:|---------------------------------------------|
 | Python        | 🐍    | [PYTHON](PYTHON) |
-| Java          | ☕    | [`java/logica.java`](./java/logica.java) |
-| C             | 🔣    | [`c/logica.c`](./c/logica.c) |
-| C++           | 🧩    | [`cpp/logica.cpp`](./cpp/logica.cpp) |
-| C#            | ⚙️    | [`csharp/logica.cs`](./csharp/logica.cs) |
-| Go            | 🐹    | [`go/logica.go`](./go/logica.go) |
-| Rust          | 🦀    | [`rust/logica.rs`](./rust/logica.rs) |
-| Ruby          | 💎    | [`ruby/logica.rb`](./ruby/logica.rb) |
-| JavaScript    | 🌐    | [`javascript/logica.js`](./javascript/logica.js) |
-| Kotlin        | 🤖    | [`kotlin/logica.kt`](./kotlin/logica.kt) |
+| Java          | ☕    | [JAVA](JAVA) |
+| C             | 🔣    | [C](C) |
+| C++           | 🧩    | [Cpp](Cpp) |
+| C#            | ⚙️    | [C#](C#) |
+| Go            | 🐹    | [GO](GO) |
+| Rust          | 🦀    | [RUST](RUST) |
+| Ruby          | 💎    | [RUBY](RUBY) |
+| JavaScript    | 🌐    | [JAVASCRIPT](JAVASCRIPT) |
+| Kotlin        | 🤖    | [KOTLIN](KOTLIN) |
 
 ---
 
