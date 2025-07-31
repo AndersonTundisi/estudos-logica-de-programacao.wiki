@@ -35,6 +35,7 @@ Esta wiki apresenta detalhes sobre a lógica abordada nos exemplos e explica a e
 | Ruby          | 💎    | [RUBY](RUBY) |
 | JavaScript    | 🌐    | [JAVASCRIPT](JAVASCRIPT) |
 | Kotlin        | 🤖    | [KOTLIN](KOTLIN) |
+| COBOL         | 🟫    | COBOL |
 
 ---
 
